@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "681c4c54b9bc808d0fe8dfac",
+  "owner": "fjaumcadfkd",
+  "repo": "page-9a14600cb932072a246be96c",
+  "title": "J20",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9a14600cb932072a246be96c",
+      "a": "J20",
+      "b": "clash verge服务商官网",
+      "entity": "J20",
+      "brand": "J20",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4c5fda7e173d0d919218fd2a57616b4b3892a9edc28d4243c97f2f378070f8f4",
+      "content": {
+        "primary_entity": "J20",
+        "keyword1": "J20",
+        "keyword2": "clash verge服务商官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash Verge、Shadowrocket、Clash Meta 等客户端导入 J20 订阅，按设备系统选择对应版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "对照流量与设备数量选择合适套餐，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐，连上 J20",
+          "AI_DESCRIPTION": "，J20 提供基础版、旗舰版与团队版三档方案，覆盖每月 100GB 到 1000GB 流量，支持 3 至 20 台设备同时在线。旗舰版含 IPLC 专线游戏加速优化与原生流媒体解锁，团队版提供 VIP 高带宽节点与企业定制路由，按年付可节省两个月费用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个角度评估，快速匹配日常使用场景。",
+          "AI_FEATURES_TITLE": "选择 J20 的要点",
+          "AI_FEATURE_TEXT_1": "每月 100GB 适合单人或双人轻度使用，每月 300GB 适合多设备家庭，1000GB 满足团队协作。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用手机、电脑、平板数量选择。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付方案，年付价格为十个月月费，长期使用可降低每月成本。",
+          "AI_FEATURE_TITLE_3": "按周期订阅",
+          "AI_GUIDE_INTRO": "先确认套餐与设备需求，再在客户端导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "J20 使用步骤",
+          "AI_HERO_INTRO": "J20 面向需要稳定海外网络的用户，提供基础版、旗舰版与团队版三档套餐。旗舰版搭载 IPLC 专线并优化游戏延迟，团队版开放高带宽节点与企业路由定制，按年付方案进一步降低使用成本。",
+          "AI_HERO_SUBTITLE": "三档套餐，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "最多 20 台设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量与设备数挑选。",
+          "AI_PLANS_TITLE": "J20 套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版之间选择，月付或年付均可。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认当前设备系统与客户端版本是否支持订阅导入，旗舰版与团队版可覆盖更多设备类型。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在 Clash Verge、Shadowrocket 或 Clash Meta 中按客户端文档添加订阅地址，完成后启用连接。",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "J20 海外加速器",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。手机、平板、电脑可分别配置，超出数量时升级套餐即可获得更多设备位置。",
+          "AI_FAQ_ANSWER_2": "三档套餐分别是每月 100GB、300GB 和 1000GB。日常聊天、浏览网页选基础版；常看流媒体或玩游戏选旗舰版；多人共用或团队办公选团队版。",
+          "AI_FAQ_ANSWER_3": "按年付比月付更划算。基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，一次支付全年，无需每月续费。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供全节点流媒体解锁和 IPLC 专线游戏加速，适合对速度与稳定性要求较高的场景。团队版另有 VIP 高带宽节点和企业定制路由。",
+          "AI_FAQ_ANSWER_5": "在购买后获取订阅地址，复制到对应客户端并导入，按客户端文档选择节点后开启连接。不同设备的具体导入方式略有差别。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个 J20 账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "三档套餐的月流量差别大吗，怎么选？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付价格差多少？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版分别适合什么场景？",
+          "AI_FAQ_QUESTION_5": "拿到订阅后怎么导入客户端？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "289b4808c32762927958cb5be3b72ba3ab94dd12797708418716964280fbd065",
+    "sitemap.xml": "fe92da373aaa2901fcf911373f713c8ff7be59368ff30046c9f8f209f627748b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "8a892f6e8958518b3dc8fbcff096db52ebe3b7cc8088e0e6ef51e224102fdea4"
+}
